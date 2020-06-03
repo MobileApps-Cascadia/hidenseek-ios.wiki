@@ -1,7 +1,7 @@
-##  Method: 
+##  Method 
 The user was given a link to access the Figma prototype. Through a Zoom meeting, the user was told about the basics of the game, so they could understand the minimal information needed to make decisions in navigating the app. The user was given a use case and told to navigate the app based on what they intuitively thought they would do. The user was asked to give their thoughts aloud as they made decisions and any other input they wanted. I was able to see the users physically navigate the Figma prototype. The results for the user testing is discussed below for each use case and the recommendations from the users. 
 
-## Use Cases:
+## Use Cases
 
 **SignUp Use Case: A user who does not have an account**
 
@@ -36,7 +36,7 @@ The user was given a link to access the Figma prototype. Through a Zoom meeting,
 * The users were able to identify the leave match button and select it to exit the game. 
 
 
-## User Recommendations:
+## User Recommendations
 * Users would like to have control over the parameters of the area the match takes place in. Example: a player should not be allowed to get in a car and drive down the street if the match is to be played in the backyard, or they are out of bounds.
 * Users want to be able to call out the players who go outside the bounds of the game.
 * Max users should be 10, enough for players to play at parties.
