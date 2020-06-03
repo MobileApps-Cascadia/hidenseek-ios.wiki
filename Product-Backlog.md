@@ -1,6 +1,4 @@
-## HideNSeek Backlog
-
-### Feature 1. Login/Signup Account Registration
+## Feature 1. Login/Signup Account Registration
 A user shall be able to sign up for a HideNSeek account, The registration process shall require email, password and username. The username will be used for identification in the list of players in the game. 
 	
     1.1 Login - The user shall be able to enter their email and Name in the text fields 
@@ -11,7 +9,7 @@ A user shall be able to sign up for a HideNSeek account, The registration proces
         1.2.1 SignUp UI 
         1.2.2 Signup functionality 
 
-### Feature 2. Host Match 
+## Feature 2. Host Match 
 A user shall be able to choose to host a match. The user shall be able to create a match if they are hosting a match.
      
      2.1 Main Screen Host/Join Match - The user shall be able to click on the Host match or Join Match button 
@@ -27,18 +25,18 @@ A user shall be able to choose to host a match. The user shall be able to create
 	     2.3.2 Functionality for Create Match HostMatch
 
 
-### Feature 3. Join Match 
+## Feature 3. Join Match 
 A user shall be able to choose to join a match. The user shall be able to be able to select the match they want to join. 
 
 
-### Feature 4. BeginMatch/MatchDetail
+## Feature 4. BeginMatch/MatchDetail
 The user shall be able to begin the match by selecting the match they want to begin in the tableview and selecting the begin match button on the Match Detail screen.
 
 	4.1 BeginMatch/MatchDetail UI - There will be a Screen for viewing the match details and a button to begin the match. 
 
 	4.2 Functionality for BeginMatch 
 
-### Feature 5. MatchPlay with Map and GPS coordinates
+## Feature 5. MatchPlay with Map and GPS coordinates
 The user shall be able to play a match that when the Match begins, there will be a timer that represents the count time, the amount of time the hiders have to hide from the seeker. When the count time ends, the search time begins during which the seeker’s mission is to find the location of all of the hiders, by only being given clues of hot or cold if they are near the hiders. The location of the players is represented by the gps coordinates of each player.  
 
  	5.1 The Count time timer 
@@ -51,12 +49,12 @@ The user shall be able to play a match that when the Match begins, there will be
 
  	5.5 The hot and cold clues 
 
-### Feature 6. End Match 
+## Feature 6. End Match 
 The user shall be able to end the match that they are playing. 
 
 	6.1 The functionality for the end of the game
 
-### Feature 7. Menu 
+## Feature 7. Menu 
 The user shall be able to select the menu icon and choose from the list the screen they wish to navigate to. 
 
 	7.1 The menu icon in the navigation bar
@@ -65,7 +63,7 @@ The user shall be able to select the menu icon and choose from the list the scre
 
 	7.3 The functionality for the Menu
 
-### Feature 8. GamePlay info
+## Feature 8. GamePlay info
 The user shall be able to read the directions of the game including the definitions for roles and terms of the game. 
 
 	8.1 GamePlay document - A document describing the game play will be created. 
@@ -74,7 +72,7 @@ The user shall be able to read the directions of the game including the definiti
 
 	8.3 Functionality for GamePlay
 
-### Feature 9. Local storage 
+## Feature 9. Local storage 
 The user shall be able to have their Match information stored locally.
 
 	9.1 User model 
@@ -83,7 +81,7 @@ The user shall be able to have their Match information stored locally.
 
 	9.3 Local core data storage 
 
-### Feature 10. Api server storage 
+## Feature 10. Api server storage 
 The user shall be able to have their Match information stored on a server.
 
 	10.1 Api documentation 
