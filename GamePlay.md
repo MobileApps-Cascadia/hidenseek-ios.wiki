@@ -1,4 +1,4 @@
-# HideNSeek - a location based version of the traditional game
+## HideNSeek - a location based version of the traditional game
 
 ## Introduction
 
