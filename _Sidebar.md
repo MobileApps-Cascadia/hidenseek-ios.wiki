@@ -3,7 +3,7 @@
 **Overview** 
 
 * [Home](https://github.com/MobileApps-Cascadia/hidenseek-ios/wiki)
-* [Product Backlog](https://github.com/MobileApps-Cascadia/hidenseek-ios/blob/develop/Assets/BacklogDocument)
+* [Product Backlog](https://github.com/MobileApps-Cascadia/hidenseek-ios/wiki/Product-Backlog)
 
 **Documents**
 * [GamePlay](https://github.com/MobileApps-Cascadia/hidenseek-ios/wiki/GamePlay)
