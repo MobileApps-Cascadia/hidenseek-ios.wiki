@@ -10,4 +10,4 @@
 
 **User Testing**
 * [Figma Prototype](https://www.figma.com/proto/Xcc8MuDiCiXUlqzJOuIoEZ/HideNSeek?node-id=9%3A2&scaling=min-zoom)
-* [User Testing Results](https://github.com/MobileApps-Cascadia/hidenseek-ios/wiki/User-testing-Results-Round-1)
+* [User Testing Results](https://github.com/MobileApps-Cascadia/hidenseek-ios/wiki/User-testing-Results--1)
