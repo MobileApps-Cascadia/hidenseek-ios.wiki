@@ -1,6 +1,6 @@
 ## Color Palette
 
-[[https://github.com/MobileApps-Cascadia/hidenseek-ios/blob/develop/Assets/Screenshots/ColorPalateScreenshot.png|width=100]]
+[[https://github.com/MobileApps-Cascadia/hidenseek-ios/blob/develop/Assets/Screenshots/ColorPalateScreenshot.png|width=550px]]
 
 *  **#405359 Used for the Background of the app**
 
