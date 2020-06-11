@@ -7,7 +7,8 @@
 
 **Documents**
 * [GamePlay](https://github.com/MobileApps-Cascadia/hidenseek-ios/wiki/GamePlay)
-* [HideNSeek Comparable](https://github.com/MobileApps-Cascadia/hidenseek-ios/wiki/HideNSeek-Comparable)
+* [Comparable](https://github.com/MobileApps-Cascadia/hidenseek-ios/wiki/HideNSeek-Comparable)
+* [Design Palette](https://github.com/MobileApps-Cascadia/hidenseek-ios/wiki/Design-Palette)
 * [User Scenarios](https://github.com/MobileApps-Cascadia/hidenseek-ios/wiki/User-Scenarios)
 
 **User Testing**
