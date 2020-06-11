@@ -3,17 +3,17 @@ The user was given a link to access the Figma prototype. Through a Zoom meeting,
 
 ## Use Cases
 
-**SignUp Use Case: A user who does not have an account**
+### SignUp Use Case: A user who does not have an account
 
 * The users were able to have a clear understanding of the login page and the fields that were required in order to login. 
 * The users were able to navigate to the signup page and narrate how they would input the required fields to create an account.
 
-**Login Use Case: A user who does have an account**
+### Login Use Case: A user who does have an account
 
 * The users were able to have a clear understanding of the login page and the fields that were required in order to login. 
 * The users were able to narrate how they would input the required fields to login.
 
-**Logged in user Host Match Use Case: A logged in user who wants to host a match**
+### Logged in user Host Match Use Case: A logged in user who wants to host a match
 
 * The users were able to navigate to the Matches tableView from the main screen by selecting the Host Match button. 
 * The users were able to identify the add icon and know that its purpose was to create a match. 
@@ -23,7 +23,7 @@ The user was given a link to access the Figma prototype. Through a Zoom meeting,
 * The users were able to select the host match button to navigate back to the Matches tableView and identify their created match. 
 * The users were able to also identify what the icons were in the bottom navigation bar. 
 
-**Logged in user Join a match Use Case: A logged in user who wants to Join a match**
+### Logged in user Join a match Use Case: A logged in user who wants to Join a match
 * The users were able to navigate to the Matches tableView from the main screen by selecting the Join Match button. 
 * The users were able to identify the match that was created in the tableView and know that they were to select that match to join the game. 
 * The users were navigated to the MatchDetail screen and they were able to identify the details of the game. 
@@ -31,7 +31,7 @@ The user was given a link to access the Figma prototype. Through a Zoom meeting,
 * The users were able to identify the meaning of the players list and selected the begin match button to be navigated to the count time screen. 
 * The users were able to also identify what the icons were in the bottom navigation bar. 
 
-**Leave Match Game Use Case: A user who wants to leave the match**
+### Leave Match Game Use Case: A user who wants to leave the match
 
 * The users were able to identify the leave match button and select it to exit the game. 
 
