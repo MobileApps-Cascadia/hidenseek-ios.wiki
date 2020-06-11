@@ -1,4 +1,4 @@
-![HideNSeekLogo](https://github.com/MobileApps-Cascadia/hidenseek-ios/blob/develop/Assets/HideNSeekLogo120.png)
+[[https://github.com/MobileApps-Cascadia/hidenseek-ios/blob/develop/Assets/HideNSeekLogo120.png|width=50px]]
 
 **Overview** 
 
