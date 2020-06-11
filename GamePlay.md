@@ -29,31 +29,31 @@ If a hider’s status has changed to found, their location will no longer be vis
 
 ## Definitions
 
-_Begin Match_ - The point where the Count Time has started. 
+**_Begin Match_ -** The point where the Count Time has started. 
 
-_Cold_ - The clue, blue in color, for the Seeker that the player is not in close proximity to them.
+**_Cold_ -** The clue, blue in color, for the Seeker that the player is not in close proximity to them.
 
-_Count Time_ - The time in seconds for the Hiders to hide before the Search Time begins. 
+**_Count Time_ -** The time in seconds for the Hiders to hide before the Search Time begins. 
 
-_Found_ - The Hider has confirmed that the Seeker has located the Hider by their GPS coordinates and the game has ended for that particular Hider. 
+**_Found_ -** The Hider has confirmed that the Seeker has located the Hider by their GPS coordinates and the game has ended for that particular Hider. 
 
-_Game Master_ - The player that can choose who will be the Seeker in the next Match.
+**_Game Master_ -** The player that can choose who will be the Seeker in the next Match.
 
-_Hider_ - A player who during the Count Time conceals themselves from the Seeker and during Search time stays hidden.
+**_Hider_ -** A player who during the Count Time conceals themselves from the Seeker and during Search time stays hidden.
 
-_Hot_ - The clue red in color, for the Seeker that they are in close proximity to a hider.
+**_Hot_ -** The clue red in color, for the Seeker that they are in close proximity to a hider.
 
-_Match End_ - The time when the Search time runs out or all of the Hiders have been found. 
+**_Match End_ -** The time when the Search time runs out or all of the Hiders have been found. 
 
-_Match Host_ - The player that chooses to be the creator of the Match and also takes on the role of the Seeker.
+**_Match Host_ -** The player that chooses to be the creator of the Match and also takes on the role of the Seeker.
 
-_Match Name_ - The name given to a newly created Match chosen by the host.
+**_Match Name_ -** The name given to a newly created Match chosen by the host.
 
-_Match Password_ - The password chosen by the Host to be the word that other players will need to be able to join the Match.
+**_Match Password_ -** The password chosen by the Host to be the word that other players will need to be able to join the Match.
 
-_Search Time_ -  The time in minutes for the Seeker to find the players.
+**_Search Time_ -**  The time in minutes for the Seeker to find the players.
 
-_Seeker_ - The Match Host, and who will close their eyes during the Count Time and search for the Hiders in the allotted Search Time. 
+**_Seeker_ -** The Match Host, and who will close their eyes during the Count Time and search for the Hiders in the allotted Search Time. 
 
 
 
