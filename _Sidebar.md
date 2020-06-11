@@ -7,6 +7,7 @@
 
 **Documents**
 * [GamePlay](https://github.com/MobileApps-Cascadia/hidenseek-ios/wiki/GamePlay)
+* [HideNSeek Comparable](https://github.com/MobileApps-Cascadia/hidenseek-ios/wiki/HideNSeek-Comparable)
 
 **User Testing**
 * [Figma Prototype](https://www.figma.com/proto/Xcc8MuDiCiXUlqzJOuIoEZ/HideNSeek?node-id=9%3A2&scaling=min-zoom)
