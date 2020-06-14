@@ -8,7 +8,7 @@
 
 ## Goal
 
-The goal of HideNSeek is for the Seeker to find all of the Hiders in the allotted Search time, or if you are a Hider, the goal is to not be “found” by the Seeker in the allotted Search* time.
+The goal of HideNSeek is for the Seeker to find all of the Hiders in the allotted Search time, or if you are a Hider, the goal is to not be “found” by the Seeker in the allotted Search time.
 
 ## Players
 
